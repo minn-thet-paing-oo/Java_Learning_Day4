@@ -9,6 +9,9 @@ class Dog extends Animal {
     public void makeSound() {
         System.out.println("The dog barks: Woof Woof!");
     }
+    public void getLength() {
+        System.out.println("The dog is 60 cm long.");
+    }
 }
 
 class Cat extends Animal {
@@ -16,13 +19,16 @@ class Cat extends Animal {
     public void makeSound() {
         System.out.println("The cat meows: Meow!");
     }
+    public void getLength() {
+        System.out.println("The cat is 40 cm long.");
+    }
 }
 
 public class MethodOverriding {
     public static void main(String[] args) {
         Animal animal = new Animal();
-        Animal dog = new Dog();
-        Animal cat = new Cat();
+        Dog dog = new Dog();
+        Cat cat = new Cat();
 
         System.out.println("Animal sound:");
         animal.makeSound();
